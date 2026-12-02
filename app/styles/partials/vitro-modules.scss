@@ -1602,3 +1602,105 @@
 		margin-bottom: 30px;
 	}
 }
+
+/******* Information Links Module *******/
+  .infolinks-bg-navy {
+      background-color: #182B49;
+  }
+
+  .infolinks-bg-sand {
+      background-color: #F5F0E6;
+  }
+
+  .infolinks-bg-white {
+      background-color: #fff;
+  }
+
+  .jumbotron-info-links .infolink {
+      background-color: #00629B;
+      border-radius: 14px;
+  }
+
+  .jumbotron-info-links.infolinks-bg-navy .infolink {
+      background-color: #F5F0E6;
+  }
+
+  .jumbotron-info-links.infolinks-bg-white .infolink:hover,
+  .jumbotron-info-links.infolinks-bg-sand .infolink:hover {
+      background-color: #182B49;
+  }
+
+  .jumbotron-info-links.infolinks-bg-navy .infolink:hover {
+      background-color: #00629B;
+  }
+
+  .jumbotron-info-links.infolinks-bg-navy .infolink:hover a {
+      color: #fff;
+  }
+
+  .jumbotron-info-links a {
+      display: flex;
+      color: #fff;
+      text-decoration: none !important;
+      font-weight: 700;
+      font-size: 20px;
+      justify-content: space-between;
+      padding: 24px 32px;
+  }
+
+  .jumbotron-info-links.infolinks-bg-navy a {
+      color: #182B49;
+  }
+
+  .jumbotron-info-links h2 {
+      color: #182B49;
+      margin-top: 0;
+  }
+
+  .jumbotron-info-links.infolinks-bg-navy h2 {
+      color: #fff;
+  }
+
+  .layout-full .jumbotron-info-links .container {
+      padding: 84px 15px;
+  }
+
+  .jumbotron-info-links .container {
+      padding: 40px 30px;
+  }
+
+  .jumbotron-info-links.infolinks-bg-white .container {
+      padding: 0 30px;
+  }
+
+  .main-section .jumbotron-info-links .container {
+      padding: 40px 30px;
+  }
+
+  .main-section .jumbotron-info-links.infolinks-bg-white .container {
+      padding: 0 30px;
+  }
+
+  .infolinks-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+  }
+
+  .infolink {
+      width: 100%;
+      margin: 1.15%;
+  }
+
+  .infolink span {
+      width: 95%;
+  }
+
+  @media (min-width: 769px) {
+      .infolink {
+          width: 31%;
+      }
+
+      .main-section .infolink {
+          width: 47%;
+      }
+  }
